@@ -1,0 +1,57 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: "hsl(210 40% 98%)",
+        foreground: "hsl(210 40% 18%)",
+        card: "hsl(210 40% 96%)",
+        'card-foreground': "hsl(210 40% 18%)",
+        popover: "hsl(210 40% 96%)",
+        'popover-foreground': "hsl(210 40% 18%)",
+        primary: "hsl(210 40% 36%)",
+        'primary-foreground': "hsl(210 40% 98%)",
+        secondary: "hsl(210 86% 78%)",
+        'secondary-foreground': "hsl(210 86% 20%)",
+        muted: "hsl(210 40% 96%)",
+        'muted-foreground': "hsl(210 40% 42%)",
+        accent: "hsl(48 94% 54%)",
+        'accent-foreground': "hsl(48 94% 21%)",
+        destructive: "hsl(0 72% 48%)",
+        'destructive-foreground': "hsl(0 72% 96%)",
+        border: "hsl(210 40% 90%)",
+        input: "hsl(210 40% 90%)",
+        ring: "hsl(210 86% 78%)",
+        success: "hsl(142 45% 45%)",
+        'success-foreground': "hsl(142 45% 15%)",
+        warning: "hsl(36 97% 50%)",
+        'warning-foreground': "hsl(36 97% 18%)",
+        info: "hsl(192 74% 52%)",
+        'info-foreground': "hsl(192 74% 15%)",
+      },
+      borderRadius: {
+        lg: "1rem",
+        md: "0.625rem",
+        sm: "0.375rem",
+        xl: "1.5rem",
+        '2xl': "2rem",
+      },
+      spacing: {
+        xs: "0.5rem",
+        sm: "0.75rem",
+        md: "1rem",
+        lg: "1.5rem",
+        xl: "2rem",
+        '2xl': "3rem",
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
